@@ -1,10 +1,10 @@
     body {
         margin: 0 auto;
-        height: auto;
+        min-height: 200vh;
         max-width: 100%;
         position: relative;
         width: 1440px;
-        height: 700px;
+        height: auto;
 
         background: url("Image/sky.jpeg");
         background-size: cover;
@@ -14,11 +14,11 @@
     }
 
     .container-profile {
-        position: absolute;
-        top: 75px;
+        position: relative;
+        top: 20px;
         left: 100px;
-        width: 380px;
-        height: 380px;
+        width: 350px;
+        height: 350px;
         border: 5px solid rgb(62, 109, 171);
         border-radius: 4000px;
         overflow: hidden;
@@ -32,10 +32,10 @@
     }
 
     .main-container {
-        position: absolute;
+        position: relative;
         top: 150px;
-        left: 130px;
-        width: 1200px;
+        left: 180px;
+        width: 1100px;
         height: 2400px;
 
         border: 10px solid rgba(253, 253, 253, 0.2);
@@ -54,7 +54,7 @@
 
     .mga-button-container {
         z-index: 100;
-        position: sticky;
+        position: fixed;
         top: -5px;
         width: 1550px;
         height: 100px;
@@ -83,9 +83,15 @@
         background-color: rgb(27, 103, 141);
     }
     .each-section-box {
-        position: absolute;
-        width: 1120px;
-        height: 550px;
+        display: flex;
+        position: relative;/* absolute */
+        align-items: center;
+        gap: 20px;
+        width: 1020px;
+        height: 520px;
+
+        margin-top: 40px;
+        margin-left: 40px;
 
         border: 2px solid white;
         border-radius: 10px;
@@ -96,8 +102,11 @@
     }
 
     .headings-mover {
-        margin-left: 20px;
+        position: absolute;
+        margin-left: 70px;
+        margin-top: -420px;
         color:#205b77;
+        size: 150%;
     }
 
     .mga-container-ng-project {
@@ -112,6 +121,7 @@
         height: 100px;
         margin-top: 100px;
     }
+
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
     @media (max-width: 767px){
