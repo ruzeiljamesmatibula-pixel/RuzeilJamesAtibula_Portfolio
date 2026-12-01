@@ -1,6 +1,6 @@
     body {
         margin: 0 auto;
-        min-height: 350vh;
+        height: auto;
         max-width: 100%;
         position: relative;
         width: 1440px;
@@ -105,6 +105,18 @@
         height: 200px;
         border: 1px solid gray;
         margin: 30px;
+    }
+
+    .just-a-bump {
+        width: 10px;
+        height: 100px;
+        margin-top: 100px;
+    }
+    /* Bruh I don't know what size does phone normally really have, 
+    I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
+    @media (max-width: 767px){
+        
+
     }
  
 
