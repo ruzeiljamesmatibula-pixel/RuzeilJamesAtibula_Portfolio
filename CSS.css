@@ -95,8 +95,17 @@
         scroll-margin-top: 120px;
     }
 
+    .headings-mover {
+        margin-left: 20px;
+        color:#205b77;
+    }
 
-
+    .mga-container-ng-project {
+        width: 200px;
+        height: 200px;
+        border: 1px solid gray;
+        margin: 30px;
+    }
  
 
 
