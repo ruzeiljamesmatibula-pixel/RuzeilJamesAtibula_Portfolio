@@ -29,6 +29,7 @@
        width: 100%;
        height: 100%;
        object-fit: cover;
+       
     }
 
     .main-container {
@@ -125,7 +126,10 @@
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
     @media (max-width: 767px){
-        
+        .main-container {
+            width: 500px;
+            height: 1100px;
+        }
 
     }
  
