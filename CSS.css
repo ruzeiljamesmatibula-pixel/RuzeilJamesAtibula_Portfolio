@@ -138,15 +138,16 @@
         }
 
         .mga-button-container {
-            margin-left: 40px;
+            margin-top: 25px;
+            margin-left: 35px;
             width: 430px;
-            height: 100px;
+            height: 60px;
         }
 
         .button-down{
-            padding: 5px 5%;
-            margin-top: 0px;
-            font-size: 20px;  
+            padding: 16.5px 12px;
+            margin-top: 8px;
+            font-size: 17px;  
         }
 
         .each-section-box {
@@ -158,12 +159,12 @@
         }
 
         #home-button {
-            margin-left: 1000px;
+            margin-left: 15px;
         }
         
         .container-profile {
         position: relative;
-        top: 20px;
+        top: -30px;
         left: 10px;
         width: 240px;
         height: 240px;
@@ -174,7 +175,7 @@
     }
         .headings-mover {
             left: 8px;
-            font-size: 30px;
+            font-size: 25px;
         }
 
 
