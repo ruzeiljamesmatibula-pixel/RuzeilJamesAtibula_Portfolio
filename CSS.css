@@ -123,13 +123,60 @@
         margin-top: 100px;
     }
 
+    #home-button {
+        margin-left: 940px;
+    }
+
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
     @media (max-width: 767px){
         .main-container {
-            width: 500px;
-            height: 1100px;
+            margin-top: -40px;
+            margin-left: -150px;
+            width: 330px;
+            height: auto;
         }
+
+        .mga-button-container {
+            margin-left: 40px;
+            width: 430px;
+            height: 100px;
+        }
+
+        .button-down{
+            padding: 5px 5%;
+            margin-top: 0px;
+            font-size: 20px;  
+        }
+
+        .each-section-box {
+            margin-top: 20px;
+            margin-left: 15px;
+            width: 300px;
+            justify-content: center;
+            
+        }
+
+        #home-button {
+            margin-left: 1000px;
+        }
+        
+        .container-profile {
+        position: relative;
+        top: 20px;
+        left: 10px;
+        width: 240px;
+        height: 240px;
+        border: 5px solid rgb(62, 109, 171);
+        border-radius: 4000px;
+        overflow: hidden;
+
+    }
+        .headings-mover {
+            left: 8px;
+            font-size: 30px;
+        }
+
 
     }
  
