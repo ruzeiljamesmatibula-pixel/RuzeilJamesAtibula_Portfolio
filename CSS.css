@@ -135,6 +135,8 @@
             margin-left: -150px;
             width: 330px;
             height: auto;
+
+            text-align: center;
         }
 
         .mga-button-container {
@@ -174,7 +176,8 @@
 
     }
         .headings-mover {
-            left: 8px;
+            left: -50px;
+            margin-top: -450px;
             font-size: 25px;
         }
 
