@@ -141,18 +141,44 @@
             text-align: center;
         }
 
-        .mga-button-container {
-            margin-top: 25px;
-            margin-left: 35px;
-            width: 430px;
-            height: 60px;
-        }
+      
+    .mga-button-container {
+        display: flex;
+        position: fixed;
+        z-index: 100;
 
-        .button-down{
-            padding: 16.5px 12px;
-            margin-top: 8px;
-            font-size: 17px;  
-        }
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: calc(100% - 30px);
+        max-width: 430px;
+        height: 60px;
+
+        margin: 0;
+        box-sizing: border-box;
+
+        justify-content: space-evenly;
+        align-items: center;
+
+        border: 2px solid #205b77;
+        border-radius: 30px;
+
+        background: radial-gradient(
+        circle,
+        rgb(34, 175, 197),
+        rgb(19, 100, 141)
+    );
+        overflow: hidden;
+}
+
+    .button-down {
+        margin: 0;
+        padding: 20px 10px;
+        font-size: clamp(12px, 3.5vw, 17px);
+        white-space: nowrap;
+    }
+
 
         .each-section-box {
             margin-top: 20px;
