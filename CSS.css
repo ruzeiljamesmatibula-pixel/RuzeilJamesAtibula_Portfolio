@@ -443,6 +443,12 @@
             align-items: flex-start;
         }
 
+       #section-four h3,
+       #section-four h4 {
+            margin-top: 4px;
+            margin-bottom: 4px;
+            line-height: 1.2;
+        }
     }
 
             
@@ -640,6 +646,13 @@ LANDSCAPE DITO SA BABA
 
         #section-four h4 {
             size: 100%;
+        }
+
+        #section-four h3,
+       #section-four h4 {
+            margin-top: 4px;
+            margin-bottom: 4px;
+            line-height: 1.2;
         }
 }
 
