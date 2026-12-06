@@ -23,6 +23,7 @@
         border-radius: 4000px;
         overflow: hidden;
 
+        flex-shrink: 0;
     }
 
     .big-profile {
@@ -88,7 +89,7 @@
     }
     .each-section-box {
         display: flex;
-        position: relative;/* absolute */
+        position: relative;
         align-items: center;
         gap: 20px;
         width: 1020px;
@@ -130,6 +131,15 @@
         margin-left: 940px;
     }
 
+    .text {
+        color: rgb(57, 57, 161);
+        margin-top: -40px;
+        margin-left: 120px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
     @media (max-width: 767px){
@@ -138,6 +148,7 @@
             width: 330px;
             height: auto;
 
+            flex-direction: column;
             text-align: center;
         }
 
@@ -180,15 +191,26 @@
     }
 
 
+       
         .each-section-box {
+            display: flex;
+            flex-direction: column;
+
+            align-items: center;
+            justify-content: flex-start;
+
+            gap: 10px;
+
             margin-top: 20px;
             margin-left: auto;
             margin-right: auto;
+
             width: calc(100% - 20px);
-            justify-content: center;
-            
+            height: 520px;
+
             box-sizing: border-box;
         }
+
 
         #home-button {
             margin-left: 1px;
@@ -201,7 +223,7 @@
         
         .container-profile {
         position: relative;
-        top: -45px;
+        top: 20px;
         left: auto;
         margin-left: auto;
         margin-right: auto;
@@ -213,14 +235,138 @@
 
     }
         .headings-mover {
-            left: -50px;
-            margin-top: -450px;
-            font-size: 25px;
+        position: relative;
+        left: auto;
+        margin: 0;
+        margin-top: 10px;
+        font-size: 25px;
+        color: #205b77;
+        text-align: center;
+    }   
+
+        
+        .text {
+            color: rgb(57, 57, 161);
+
+            margin: 0;
+            margin-top: 40px;
+            width: 90%;
+
+            display: flex;
+            flex-direction: column;
+
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 100%;
         }
 
 
     }
- 
+
+   
+@media (max-width: 1000px) and (orientation: landscape) {
+
+    body {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-container {
+        position: relative;
+        top: 0;
+        margin: 100px auto 0;
+        width: calc(100% - 40px);
+        max-width: 700px;
+        height: auto;
+        min-height: 1000px;
+        box-sizing: border-box;
+        overflow: visible;
+    }
+
+    .container-profile {
+        position: relative;
+        top: 10px;
+        left: auto;
+        margin: 0 auto;
+        width: 190px;
+        height: 190px;
+    }
+
+    .mga-button-container {
+        display: flex;
+        position: fixed;
+        z-index: 1000;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: calc(100% - 30px);
+        max-width: 600px;
+        height: 60px;
+        margin: 0;
+        box-sizing: border-box;
+
+        justify-content: space-evenly;
+        align-items: center;
+
+        border: 2px solid #205b77;
+        border-radius: 30px;
+
+        background: radial-gradient(
+            circle,
+            rgb(34, 175, 197),
+            rgb(19, 100, 141)
+        );
+    }
+
+    .button-down {
+        margin: 0;
+        padding: 12px 10px;
+        font-size: clamp(12px, 2vw, 17px);
+        white-space: nowrap;
+    }
+
+    .each-section-box {
+        position: relative;
+        display: flex;
+
+        width: calc(100% - 20px);
+        max-width: 650px;
+        height: 280px;
+
+        margin: 20px auto;
+        box-sizing: border-box;
+
+        justify-content: center;
+        align-items: center;
+
+        scroll-margin-top: 100px;
+    }
+
+    .headings-mover {
+        position: absolute;
+        left: auto;
+        margin: 0;
+        margin-left: -450px;
+        margin-top: -210px;
+        font-size: 25px;
+    }
+
+    #home-button {
+        margin-left: 0;
+    }
+
+    .container-profile {
+        margin-left: 30px;
+    }
+    .text {
+        margin-top: 0px;
+        margin-left: 0px;
+        font-size: 100%;
+    }
+}
 
 
 
