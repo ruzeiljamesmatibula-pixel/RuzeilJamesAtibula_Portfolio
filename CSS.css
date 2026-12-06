@@ -447,6 +447,11 @@
         margin-left: 0px;
         font-size: 100%;
     }
+
+    #section-one {
+        flex-direction: row;
+        align-items: center;
+    }
 }
 
 
