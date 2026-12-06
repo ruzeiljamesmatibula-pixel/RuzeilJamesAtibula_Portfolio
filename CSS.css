@@ -338,8 +338,13 @@
 
             font-size: 100%;
         }
-
-
+        #section-two .headings-mover {
+            left: 50%;
+            right: auto;
+            transform: translateX(-50%);
+            margin: 0;
+            text-align: center;
+        }
     }
 
             
