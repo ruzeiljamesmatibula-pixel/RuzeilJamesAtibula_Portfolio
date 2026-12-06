@@ -184,13 +184,19 @@
             margin-top: 20px;
             margin-left: auto;
             margin-right: auto;
-            width: 300px;
+            width: calc(100% - 20px);
             justify-content: center;
             
+            box-sizing: border-box;
         }
 
         #home-button {
-            margin-left: 15px;
+            margin-left: 1px;
+        }
+
+        #skills-button {
+            padding-right: 15px;
+            padding-left: 15px;
         }
         
         .container-profile {
