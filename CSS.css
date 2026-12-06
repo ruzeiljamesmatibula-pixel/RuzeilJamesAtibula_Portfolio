@@ -477,6 +477,7 @@ LANDSCAPE DITO SA BABA
             rgb(34, 175, 197),
             rgb(19, 100, 141)
         );
+        overflow: hidden;
     }
 
     .button-down {
