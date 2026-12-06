@@ -481,7 +481,7 @@ LANDSCAPE DITO SA BABA
 
     .button-down {
         margin: 0;
-        padding: 12px 10px;
+        padding: 20px 20px;
         font-size: clamp(12px, 2vw, 17px);
         white-space: nowrap;
     }
