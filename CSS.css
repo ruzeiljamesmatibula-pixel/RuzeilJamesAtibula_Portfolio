@@ -194,6 +194,16 @@
             color: #205b77;
             margin: 0 0 12px 0;
             font-size: 24px;
+
+            display: inline-block;
+            width: fit-content;
+            padding: 5px 10px;
+            box-sizing: border-box;
+
+            border: 1px solid black;
+            border-radius: 10px;
+            
+            background: rgb(87, 149, 248);
         }
 
        
@@ -215,7 +225,26 @@
             font-weight: normal;
         }
 
-    
+
+
+
+
+
+
+
+    /* VERTICAL DITO SA BABA */
+
+
+
+
+
+
+
+
+
+
+
+
 
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
@@ -345,11 +374,54 @@
             margin: 0;
             text-align: center;
         }
+
+        .skill-category h2 {
+        font-size: 20px;
+      }
+
+        .skill-list h3 {
+            font-size:  14px;
+        }
     }
 
             
 
       
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+LANDSCAPE DITO SA BABA
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 @media (max-width: 1000px) and (orientation: landscape) {
@@ -437,7 +509,7 @@
         margin: 0;
         margin-left: -450px;
         margin-top: -210px;
-        font-size: 25px;
+        font-size: 30px;
     }
 
     #home-button {
@@ -457,6 +529,10 @@
         flex-direction: row;
         align-items: center;
     }
+
+    #section-two .headings-mover {
+           margin-left: -50px;
+        }
 }
 
 
