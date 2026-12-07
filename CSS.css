@@ -458,6 +458,11 @@
             margin-left: -20%;
             margin-right: auto;
         }
+
+        #section-three .headings-mover {
+            margin-left: 5%;
+            margin-right: auto;
+        }
         
     }
 
@@ -522,8 +527,8 @@ LANDSCAPE DITO SA BABA
 
     .container-profile {
         position: relative;
-        top: 10px;
-        left: auto;
+        top: 20 px;
+        left: 10px;
         margin: 0 auto;
         width: 190px;
         height: 190px;
@@ -596,7 +601,7 @@ LANDSCAPE DITO SA BABA
 
    
     .text {
-        margin-top: 0px;
+        margin-top: 20px;
         margin-left: 0px;
         font-size: 100%;
     }
@@ -646,8 +651,9 @@ LANDSCAPE DITO SA BABA
         }
 
         #section-four .contact-column {
-            margin: 0 0 0 30px;
+            margin: -20px 0 0 30px;
             align-items: flex-start;
+            padding-bottom: 40px;
         }
 
         #section-four h3 {
@@ -663,6 +669,7 @@ LANDSCAPE DITO SA BABA
             margin-top: 4px;
             margin-bottom: 4px;
             line-height: 1.2;
+            font-size: 80% ;
         }
 
         #section-three .headings-mover {
