@@ -286,7 +286,7 @@
 
     /* Bruh I don't know what size does phone normally really have, 
     I already asked chatgpt,gemini,and google searched it but all of it has different recommendations */
-    @media (max-width: 767px){
+    @media (max-width: 500px){
         .main-container {
             margin-top: -40px;
             width: 330px;
@@ -448,7 +448,17 @@
             margin-top: 4px;
             margin-bottom: 4px;
             line-height: 1.2;
+            font-size: 80% ;
         }
+        #section-four h3 {
+            margin-left: -30%;
+            margin-right: auto;
+        }
+        #section-four h4 {
+            margin-left: -20%;
+            margin-right: auto;
+        }
+        
     }
 
             
@@ -654,6 +664,12 @@ LANDSCAPE DITO SA BABA
             margin-bottom: 4px;
             line-height: 1.2;
         }
+
+        #section-three .headings-mover {
+            margin-left: 0%;
+            margin-right: auto;
+        }
+        
 }
 
 
