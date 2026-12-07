@@ -278,8 +278,8 @@
     }
 
     #preview img {
-        max-width: 85%;
-        max-height: 85%;
+        max-width: 55%;
+        max-height: 55%;
         border-radius: 10px;
     }
 
@@ -292,6 +292,23 @@
         background: none;
         border: none;
         cursor: pointer;
+    }
+
+    .preview-box h1 {
+    margin: 10px 0;
+}
+
+    .move-one-project {
+     position: absolute;
+        top: 35px;
+        font-size: 70px;
+    }
+
+    .move-bottom-one-project {
+        position: absolute;
+        left: 40%;
+        bottom: 60px;
+        font-size: 30px;
     }
 
 
