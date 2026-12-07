@@ -28,3 +28,21 @@ contact.addEventListener("click", function(){
     gocontact.scrollIntoView({behavior:"smooth"});
 });
 
+
+
+
+
+
+const preview = document.getElementById("preview");
+const previewImg = document.getElementById("previewImg");
+
+document.querySelectorAll(".mga-container-ng-project img").forEach(img => {
+    img.onclick = function() {
+        previewImg.src = this.src;
+        preview.style.display = "flex";
+    };
+});
+
+document.getElementById("closePreview").onclick = function() {
+    preview.style.display = "none";
+};
